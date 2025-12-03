@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PsyTeach AI — Dashboard</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+
+<body>
+    <div class="dash-container">
+
+        <h1 class="dash-title">📊 PsyTeach AI — Real-Time Dashboard</h1>
+
+        <div class="grid">
+            <!-- Emotion Frequency -->
+            <div class="card">
+                <h2>Emotion Frequency</h2>
+                <canvas id="emotionChart"></canvas>
+            </div>
+
+            <!-- Attention Score -->
+            <div class="card">
+                <h2>Attention Score Timeline</h2>
+                <canvas id="attentionChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="summary-card">
+            <h3>Total Events: <span id="eventCount">0</span></h3>
+            <h3>Average Attention: <span id="avgAttention">0%</span></h3>
+        </div>
+
+    </div>
+
+    <script src="/static/dashboard.js"></script>
+
+</body>
+</html>
