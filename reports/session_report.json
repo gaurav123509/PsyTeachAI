@@ -1,11 +1,13 @@
 {
-  "updated_at": "2025-12-03T06:36:50.282036Z",
+  "updated_at": "2025-12-03T07:02:46.424856Z",
   "summary": {
-    "neutral": 70,
-    "happy": 7,
+    "neutral": 36,
+    "happy": 24,
     "no-face": 11,
-    "surprised": 1
+    "sad": 2,
+    "angry": 1,
+    "surprised": 3
   },
-  "avg_attention": 86.3,
-  "total_events": 89
+  "avg_attention": 80.8,
+  "total_events": 77
 }
