@@ -10,46 +10,45 @@
 
   <link rel="stylesheet" href="/static/style.css" />
 </head>
+
 <body>
 <div class="meet-shell">
 
-  <!-- TOP BAR (like Google Meet) -->
-  <header class="top-bar">
+  <!-- TOP BAR -->
+  <header class="top-bar">CC
     <div class="top-left">
       <div class="logo-dot"></div>
       <div class="logo-text">PsyTeach <span>AI</span></div>
     </div>
     <div class="top-right">
-      <span class="chip">Class Code: <b>PSY-123</b></span>
+      <span class="chip">Session ID: <b id="sessionIdText">Not Started</b></span>
       <span class="chip" id="timeChip">--:--</span>
     </div>
   </header>
 
-  <!-- MAIN AREA -->
+  <!-- MAIN -->
   <main class="main-area">
-    <!-- VIDEO + TILES -->
+
     <section class="video-area">
       <div class="main-video-tile">
-        <video id="camera" autoplay playsinline></video>
+        <video id="camera" autoplay playsinline muted></video>
         <div class="main-label-row">
           <span class="name-label">You</span>
           <span class="status-label" id="currentEmotionText">Neutral</span>
         </div>
       </div>
 
-      <!-- Extra tiles (for multi-face display style) -->
-      <div id="tilesContainer" class="tiles-grid">
-        <!-- JS will inject Student tiles here -->
-      </div>
+      <div id="tilesContainer" class="tiles-grid"></div>
     </section>
 
-    <!-- RIGHT PANEL: EMOTION INFO + LOG -->
+    <!-- SIDE PANEL -->
     <aside class="side-panel">
+
       <div class="side-card">
         <h3>Live Emotion Status</h3>
         <div class="status-row">
           <div class="status-box">
-            <div class="label">Current Emotion</div>
+            <div class="label">Emotion</div>
             <div class="value" id="badgeText">Neutral</div>
           </div>
           <div class="status-box">
@@ -58,37 +57,39 @@
           </div>
         </div>
         <div id="confusionAlert" class="alert" style="display:none;">
-          ⚠ Student seems confused — slow down and re-explain.
+          ⚠ Student seems confused — slow down.
         </div>
       </div>
 
       <div class="side-card">
         <h3>Teaching Hint</h3>
-        <p id="teachingMode">
-          Normal explanation — continue teaching at your usual pace.
-        </p>
+        <p id="teachingMode">Normal explanation.</p>
       </div>
 
       <div class="side-card log-card">
         <h3>Timeline</h3>
         <div id="logList" class="log-list"></div>
       </div>
+
     </aside>
   </main>
 
-  <!-- BOTTOM CONTROLS (Meet style) -->
+  <!-- BOTTOM BAR -->
   <footer class="bottom-bar">
     <div class="bottom-center">
       <button class="round-btn mute">🎙️</button>
       <button class="round-btn cam">📷</button>
       <button class="round-btn end">⛔</button>
     </div>
+
     <div class="bottom-right">
+      <button class="pill-btn primary" id="startSessionBtn">▶ Start Class</button>
       <button class="pill-btn" id="startBtn">Start Detection</button>
       <button class="pill-btn ghost" id="stopBtn">Stop</button>
       <a href="/dashboard" class="pill-btn ghost" style="text-decoration:none;">Dashboard</a>
     </div>
   </footer>
+
 </div>
 
 <script defer src="/static/script.js"></script>

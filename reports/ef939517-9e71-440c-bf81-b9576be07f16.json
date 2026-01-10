@@ -1,0 +1,117 @@
+[
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:02.034353"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:02.372040"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:03.371448"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:04.367005"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 91,
+    "timestamp": "2025-12-30T20:36:05.377219"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 69,
+    "timestamp": "2025-12-30T20:36:06.374410"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:07.364758"
+  },
+  {
+    "emotion": "happy",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:08.370706"
+  },
+  {
+    "emotion": "happy",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:09.372131"
+  },
+  {
+    "emotion": "happy",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:10.369094"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:11.371805"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 98,
+    "timestamp": "2025-12-30T20:36:12.367700"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 79,
+    "timestamp": "2025-12-30T20:36:13.363702"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2025-12-30T20:36:14.348116"
+  },
+  {
+    "emotion": "angry",
+    "attention": 39,
+    "timestamp": "2025-12-30T20:36:15.372902"
+  },
+  {
+    "emotion": "angry",
+    "attention": 30,
+    "timestamp": "2025-12-30T20:36:16.361908"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:17.363461"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:18.373141"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2025-12-30T20:36:19.348116"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:20.369538"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2025-12-30T20:36:21.354386"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:22.364116"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2025-12-30T20:36:23.349069"
+  }
+]

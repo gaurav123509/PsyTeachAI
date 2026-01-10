@@ -1,0 +1,57 @@
+[
+  {
+    "emotion": "neutral",
+    "attention": 87,
+    "timestamp": "2025-12-30T20:36:46.734632"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 98,
+    "timestamp": "2025-12-30T20:36:47.117606"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 64,
+    "timestamp": "2025-12-30T20:36:48.107026"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:49.113407"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:50.119220"
+  },
+  {
+    "emotion": "surprised",
+    "attention": 64,
+    "timestamp": "2025-12-30T20:36:51.117116"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:52.123291"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:53.123109"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:54.111329"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:55.110052"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2025-12-30T20:36:56.111711"
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:40:38.518255"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:40:38.825631"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:40:39.826580"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2026-01-03T17:40:40.810474"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2026-01-03T17:40:41.800919"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2026-01-03T17:40:42.803815"
+  },
+  {
+    "emotion": "sad",
+    "attention": 44,
+    "timestamp": "2026-01-03T17:40:43.822350"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:40:44.822883"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2026-01-03T17:40:45.807881"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2026-01-03T17:40:46.805910"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2026-01-03T17:40:47.807108"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:40:48.816751"
+  },
+  {
+    "emotion": "happy",
+    "attention": 99,
+    "timestamp": "2026-01-03T17:40:49.822448"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 84,
+    "timestamp": "2026-01-03T17:40:50.826473"
+  },
+  {
+    "emotion": "sad",
+    "attention": 46,
+    "timestamp": "2026-01-03T17:40:51.817457"
+  },
+  {
+    "emotion": "sad",
+    "attention": 82,
+    "timestamp": "2026-01-03T17:40:52.821628"
+  },
+  {
+    "emotion": "sad",
+    "attention": 82,
+    "timestamp": "2026-01-03T17:40:53.830617"
+  },
+  {
+    "emotion": "sad",
+    "attention": 76,
+    "timestamp": "2026-01-03T17:40:54.826956"
+  },
+  {
+    "emotion": "sad",
+    "attention": 65,
+    "timestamp": "2026-01-03T17:40:55.833384"
+  },
+  {
+    "emotion": "sad",
+    "attention": 78,
+    "timestamp": "2026-01-03T17:40:56.817058"
+  },
+  {
+    "emotion": "happy",
+    "attention": 64,
+    "timestamp": "2026-01-03T17:40:57.826224"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2026-01-03T17:40:58.803787"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 69,
+    "timestamp": "2026-01-03T17:40:59.827754"
+  },
+  {
+    "emotion": "happy",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:00.822242"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:01.829632"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 66,
+    "timestamp": "2026-01-03T17:41:02.827934"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:03.827082"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 82,
+    "timestamp": "2026-01-03T17:41:04.826189"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 67,
+    "timestamp": "2026-01-03T17:41:05.825289"
+  },
+  {
+    "emotion": "no-face",
+    "attention": 0,
+    "timestamp": "2026-01-03T17:41:06.807193"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:07.828021"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:08.826682"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:09.831913"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:10.827318"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 96,
+    "timestamp": "2026-01-03T17:41:11.831041"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 90,
+    "timestamp": "2026-01-03T17:41:12.830571"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 64,
+    "timestamp": "2026-01-03T17:41:13.829196"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 60,
+    "timestamp": "2026-01-03T17:41:14.829118"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 72,
+    "timestamp": "2026-01-03T17:41:15.826642"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:16.827563"
+  },
+  {
+    "emotion": "happy",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:17.828186"
+  },
+  {
+    "emotion": "happy",
+    "attention": 53,
+    "timestamp": "2026-01-03T17:41:18.833726"
+  },
+  {
+    "emotion": "happy",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:19.831141"
+  },
+  {
+    "emotion": "happy",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:20.830685"
+  },
+  {
+    "emotion": "happy",
+    "attention": 88,
+    "timestamp": "2026-01-03T17:41:21.833013"
+  },
+  {
+    "emotion": "happy",
+    "attention": 99,
+    "timestamp": "2026-01-03T17:41:22.826719"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 100,
+    "timestamp": "2026-01-03T17:41:23.825626"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 78,
+    "timestamp": "2026-01-03T17:41:24.815734"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 92,
+    "timestamp": "2026-01-03T17:41:25.827486"
+  },
+  {
+    "emotion": "sad",
+    "attention": 49,
+    "timestamp": "2026-01-03T17:41:26.820504"
+  },
+  {
+    "emotion": "neutral",
+    "attention": 65,
+    "timestamp": "2026-01-03T17:41:27.811848"
+  }
+]

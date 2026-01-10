@@ -10,64 +10,50 @@ const tilesContainer = document.getElementById("tilesContainer");
 let running = false;
 let detectTimer = null;
 
-// Load models
+/* ------------------ LOAD MODELS ------------------ */
 async function loadModels() {
-  console.log("Loading models...");
   await faceapi.nets.tinyFaceDetector.loadFromUri("/models");
   await faceapi.nets.faceExpressionNet.loadFromUri("/models");
-  console.log("Models loaded.");
 }
 
-// Start camera
+/* ------------------ CAMERA ------------------ */
 async function startCamera() {
   const stream = await navigator.mediaDevices.getUserMedia({ video: true });
   video.srcObject = stream;
 }
 
-// Map emotion to teaching guidance
+/* ------------------ TEACHING MODE ------------------ */
 function modeFromEmotion(e) {
-  switch (e) {
-    case "happy":
-      return "Go faster & add advanced examples.";
-    case "sad":
-      return "Motivate & simplify explanation.";
-    case "angry":
-      return "Stay calm, repeat step-by-step.";
-    case "fearful":
-      return "Boost confidence, go slow.";
-    case "disgusted":
-      return "Use a fresh example & re-explain.";
-    case "surprised":
-      return "Good time to go a bit deeper.";
-    case "neutral":
-      return "Normal explanation.";
-    case "no-face":
-      return "Student not visible.";
-    default:
-      return "Normal explanation.";
-  }
+  const map = {
+    happy: "Go faster & add advanced examples.",
+    sad: "Motivate & simplify explanation.",
+    angry: "Stay calm, repeat step-by-step.",
+    fearful: "Boost confidence, go slow.",
+    disgusted: "Use fresh example & re-explain.",
+    surprised: "Good time to go deeper.",
+    neutral: "Normal explanation.",
+    "no-face": "Student not visible."
+  };
+  return map[e] || "Normal explanation.";
 }
 
-// Compute attention 0–100
+/* ------------------ ATTENTION ------------------ */
 function computeAttentionScore(emotion, expressions) {
   if (emotion === "no-face") return 0;
-  const base = Math.round((expressions[emotion] || 0) * 100);
-  let score = base;
 
+  let score = Math.round((expressions[emotion] || 0) * 100);
   if (["happy", "surprised", "neutral"].includes(emotion)) score += 10;
   if (["sad", "angry", "fearful", "disgusted"].includes(emotion)) score -= 15;
 
-  if (score < 0) score = 0;
-  if (score > 100) score = 100;
-  return score;
+  return Math.max(0, Math.min(100, score));
 }
 
-// Log to UI + backend
+/* ------------------ LOGGING ------------------ */
 function sendLog(emotion, attention) {
   const time = new Date().toLocaleTimeString();
   const item = document.createElement("div");
   item.className = "log-item";
-  item.textContent = `[${time}] ${emotion} — Attention: ${attention}%`;
+  item.textContent = `[${time}] ${emotion} — ${attention}%`;
   logList.prepend(item);
 
   fetch("/api/log_emotion", {
@@ -77,28 +63,25 @@ function sendLog(emotion, attention) {
   }).catch(() => {});
 }
 
-// Update fake tiles (Google Meet style, even if single student)
+/* ------------------ STUDENT TILE ------------------ */
 function updateTiles(emotion, attention) {
   if (!tilesContainer) return;
   tilesContainer.innerHTML = "";
 
   const div = document.createElement("div");
   div.className = "tile";
+  div.style.borderColor =
+    attention < 40 ? "#ef4444" : attention < 70 ? "#eab308" : "#22c55e";
 
-  let borderColor = "#22c55e"; // green
-  if (attention < 40) borderColor = "#ef4444";
-  else if (attention < 70) borderColor = "#eab308";
-
-  div.style.borderColor = borderColor;
   div.innerHTML = `
-    <h3>Student 1</h3>
-    <div class="emotion">Emotion: <b>${emotion}</b></div>
-    <div class="attention">Attention: <b>${attention}%</b></div>
+    <h3>Student</h3>
+    <div>Emotion: <b>${emotion}</b></div>
+    <div>Attention: <b>${attention}%</b></div>
   `;
   tilesContainer.appendChild(div);
 }
 
-// Main detection loop (single face)
+/* ------------------ DETECTION LOOP ------------------ */
 async function detectLoop() {
   if (detectTimer) clearInterval(detectTimer);
 
@@ -109,14 +92,12 @@ async function detectLoop() {
       .detectSingleFace(video, new faceapi.TinyFaceDetectorOptions())
       .withFaceExpressions();
 
-    if (!result || !result.expressions) {
-      // No face
-      emotionBadge.textContent = "No Face";
-      currentEmotionText.textContent = "no-face";
+    if (!result) {
+      emotionBadge.textContent = "NO FACE";
       attentionScoreEl.textContent = "0%";
       teachingMode.textContent = modeFromEmotion("no-face");
       confusionAlert.style.display = "none";
-      if (tilesContainer) tilesContainer.innerHTML = "";
+      updateTiles("no-face", 0);
       sendLog("no-face", 0);
       return;
     }
@@ -127,39 +108,38 @@ async function detectLoop() {
     );
 
     const attention = computeAttentionScore(emotion, expressions);
-    const mode = modeFromEmotion(emotion);
 
     emotionBadge.textContent = emotion.toUpperCase();
     currentEmotionText.textContent = emotion;
     attentionScoreEl.textContent = `${attention}%`;
-    teachingMode.textContent = mode;
+    teachingMode.textContent = modeFromEmotion(emotion);
 
-    const confusedEmotions = ["sad", "angry", "fearful", "disgusted"];
-    if (confusedEmotions.includes(emotion)) {
-      confusionAlert.style.display = "block";
-    } else {
-      confusionAlert.style.display = "none";
-    }
+    confusionAlert.style.display =
+      ["sad", "angry", "fearful", "disgusted"].includes(emotion)
+        ? "block"
+        : "none";
 
     updateTiles(emotion, attention);
     sendLog(emotion, attention);
-  }, 900);
+  }, 1000);
 }
 
-// Buttons
-document.getElementById("startBtn").addEventListener("click", () => {
+/* ------------------ BUTTONS (SESSION SAFE) ------------------ */
+document.getElementById("startBtn").onclick = async () => {
+  await fetch("/api/start_session", { method: "POST" });
   running = true;
-  emotionBadge.textContent = "Detecting...";
-});
+  emotionBadge.textContent = "DETECTING...";
+};
 
-document.getElementById("stopBtn").addEventListener("click", () => {
+document.getElementById("stopBtn").onclick = async () => {
+  await fetch("/api/stop_session", { method: "POST" });
   running = false;
-  emotionBadge.textContent = "Stopped";
-});
+  emotionBadge.textContent = "STOPPED";
+};
 
-// Init
+/* ------------------ INIT ------------------ */
 (async function init() {
   await loadModels();
   await startCamera();
-  await detectLoop();
+  detectLoop();
 })();

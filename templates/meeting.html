@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PsyTeach AI Meeting</title>
+  <link rel="stylesheet" href="/static/meeting.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <span>Room: {{ room_id }}</span>
+</div>
+
+<video id="video" autoplay muted></video>
+
+<div class="controls">
+  <button id="micBtn">🎤 Mic</button>
+  <button id="camBtn">📷 Camera</button>
+</div>
+
+<script src="/static/meeting.js"></script>
+</body>
+</html>

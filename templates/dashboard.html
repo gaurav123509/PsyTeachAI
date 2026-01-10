@@ -2,42 +2,78 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>PsyTeach AI — Dashboard</title>
+    <title>PsyTeach AI — Analytics Dashboard</title>
 
     <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
+    <!-- Dashboard CSS -->
     <link rel="stylesheet" href="/static/dashboard.css">
 </head>
 
 <body>
-    <div class="dash-container">
 
-        <h1 class="dash-title">📊 PsyTeach AI — Real-Time Dashboard</h1>
+<div class="dash-container">
 
-        <div class="grid">
-            <!-- Emotion Frequency -->
-            <div class="card">
-                <h2>Emotion Frequency</h2>
-                <canvas id="emotionChart"></canvas>
-            </div>
-
-            <!-- Attention Score -->
-            <div class="card">
-                <h2>Attention Score Timeline</h2>
-                <canvas id="attentionChart"></canvas>
-            </div>
-        </div>
-
-        <!-- Summary -->
-        <div class="summary-card">
-            <h3>Total Events: <span id="eventCount">0</span></h3>
-            <h3>Average Attention: <span id="avgAttention">0%</span></h3>
-        </div>
-
+    <!-- HEADER -->
+    <div class="dash-header">
+        <h1>📊 PsyTeach AI — Teaching Intelligence Dashboard</h1>
+        <p>Real-time emotion & attention analytics</p>
     </div>
 
-    <script src="/static/dashboard.js"></script>
+    <!-- METRIC CARDS -->
+    <div class="metric-grid">
+        <div class="metric-card">
+            <h4>Total Events</h4>
+            <span id="eventCount">0</span>
+        </div>
+
+        <div class="metric-card">
+            <h4>Average Attention</h4>
+            <span id="avgAttention">0%</span>
+        </div>
+
+        <div class="metric-card">
+            <h4>Engagement Score</h4>
+            <span id="engagementScore">--</span>
+        </div>
+
+        <div class="metric-card">
+            <h4>Most Common Emotion</h4>
+            <span id="commonEmotion">--</span>
+        </div>
+    </div>
+
+    <!-- CIRCULAR CHARTS -->
+    <div class="circle-grid">
+        <div class="card">
+            <h3>🎯 Attention Level</h3>
+            <canvas id="attentionCircle"></canvas>
+        </div>
+
+        <div class="card">
+            <h3>🙂 Emotion Distribution</h3>
+            <canvas id="emotionCircle"></canvas>
+        </div>
+    </div>
+
+    <!-- MAIN GRAPHS -->
+    <div class="graph-grid">
+        <div class="card full">
+            <h3>📈 Attention Over Time</h3>
+            <canvas id="attentionChart"></canvas>
+        </div>
+
+        <div class="card full">
+            <h3>📊 Emotion Frequency</h3>
+            <canvas id="emotionChart"></canvas>
+        </div>
+    </div>
+
+</div>
+
+<!-- Dashboard Logic -->
+<script src="/static/dashboard.js"></script>
 
 </body>
 </html>
